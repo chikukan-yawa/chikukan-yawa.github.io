@@ -32,6 +32,18 @@ html.big body{font-size:20px}html.big .card .tt{font-size:1.08rem}
 .faq details{background:var(--card);border-radius:12px;padding:12px 18px;margin:0 0 10px}.faq summary{font-weight:600;cursor:pointer}.faq p{margin:.5em 0 0}
 .ikbox{margin:18px 0;padding:20px 24px;border-radius:var(--r);background:linear-gradient(135deg,#2a2015,#14110d);color:#f2e3c2}.ikbox .ikh{font-size:.85rem;letter-spacing:.2em;color:var(--gold)}.ikbox .src{color:#cdb98f;font-size:.9rem}.ikbox a{color:#f2e3c2}
 .ik{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:1.7rem;letter-spacing:.12em;margin:6px 0}
+.tree{overflow-x:auto;padding:10px 0 6px}.tree ul{display:flex;justify-content:center;padding-top:18px;position:relative;margin:0;padding-left:0}
+.tree li{list-style:none;text-align:center;position:relative;padding:18px 6px 0}
+.tree li::before,.tree li::after{content:"";position:absolute;top:0;right:50%;border-top:2px solid #c9b48a;width:50%;height:18px}
+.tree li::after{right:auto;left:50%;border-left:2px solid #c9b48a}
+.tree li:only-child::after,.tree li:only-child::before{display:none}.tree li:only-child{padding-top:0}
+.tree li:first-child::before,.tree li:last-child::after{border:0 none}.tree li:last-child::before{border-right:2px solid #c9b48a;border-radius:0 6px 0 0}.tree li:first-child::after{border-radius:6px 0 0 0}
+.tree ul ul::before{content:"";position:absolute;top:0;left:50%;border-left:2px solid #c9b48a;width:0;height:18px}
+.tree>ul{padding-top:0}
+.kn{display:inline-flex;flex-direction:column;align-items:center;gap:2px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 10px;min-width:92px;text-decoration:none;color:var(--ink);box-shadow:0 2px 8px rgba(60,40,10,.06)}
+.kn img.face{width:44px;height:44px;border-radius:50%;object-fit:cover}.kn small{color:var(--mute);font-size:.72rem;line-height:1.4;max-width:120px}a.kn:hover{border-color:var(--gold)}
+.pair{display:flex;gap:20px;justify-content:center;flex-wrap:wrap;align-items:flex-start}
+.knote{color:var(--mute);font-size:.92rem}
 .slides{position:relative;background:var(--dark);overflow:hidden}
 .track{display:flex;transition:transform .6s ease}
 .slide{position:relative;min-width:100%;aspect-ratio:16/7;max-height:560px;overflow:hidden;color:#fff;text-decoration:none}
