@@ -1,6 +1,7 @@
 
 :root{--ink:#1d1a16;--mute:#6b6257;--paper:#faf7f1;--card:#fff;--line:#ece4d6;--gold:#b8893b;--dark:#14110d;--accent:#9c2f1f;--r:16px}
 *{box-sizing:border-box}
+img{-webkit-user-drag:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
 html{scroll-behavior:smooth}
 body{margin:0;font-family:"Hiragino Sans","Noto Sans JP","Yu Gothic",system-ui,sans-serif;background:var(--paper);color:var(--ink);font-size:17px;line-height:1.85;-webkit-font-smoothing:antialiased}
 a{color:var(--accent)}
