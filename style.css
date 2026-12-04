@@ -86,6 +86,7 @@ h2.sec:before{content:"";width:6px;height:1.2em;border-radius:3px;background:var
 .leaflet-popup-content{font-size:14px;line-height:1.6}
 table.nen{width:100%;border-collapse:collapse;font-size:.95rem}
 table.nen td{border-bottom:1px solid var(--line);padding:8px 6px;vertical-align:top}
+table.nen.big td{padding:10px 8px}table.nen tr.era td{background:#f1e7d3;font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-weight:600;color:#6b4a14}table.nen td.eps{font-size:.88rem;min-width:220px}
 table.nen td:first-child{white-space:nowrap;color:var(--gold);font-weight:600}
 .prof{display:flex;gap:10px;flex-wrap:wrap;color:var(--mute);font-size:.95rem;align-items:center}
 .pn{display:flex;justify-content:space-between;gap:10px;margin:26px 0}
