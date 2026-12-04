@@ -7,11 +7,11 @@ body{margin:0;font-family:"Hiragino Sans","Noto Sans JP","Yu Gothic",system-ui,s
 a{color:var(--accent)}
 .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
 .bar{position:sticky;top:0;z-index:2000;background:rgba(20,17,13,.92);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px)}
-.bar .wrap{display:flex;align-items:center;gap:18px;height:60px}
+.bar .wrap{display:flex;align-items:center;gap:12px;height:60px;max-width:1240px}
 .logo{color:#f2e3c2;text-decoration:none;font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:1.35rem;letter-spacing:.18em;white-space:nowrap}
 .menu{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin-left:auto}
 .menu::-webkit-scrollbar{display:none}
-.menu a{color:#e6d6b4;text-decoration:none;font-size:.92rem;padding:6px 12px;border-radius:999px;white-space:nowrap}
+.menu a{color:#e6d6b4;text-decoration:none;font-size:.86rem;padding:6px 8px;border-radius:999px;white-space:nowrap}
 .menu a:hover,.menu a.on{background:rgba(255,255,255,.12);color:#fff}
 .hero{margin:0;background:#1a140e;line-height:0}.hero img{width:100%;height:auto;display:block;max-height:520px;object-fit:cover}
 .first{display:flex;align-items:center;gap:16px;margin:26px 0 0;padding:18px 22px;border-radius:var(--r);background:var(--card);border:2px solid var(--gold);text-decoration:none;color:var(--ink);box-shadow:0 6px 20px rgba(60,40,10,.08)}.first b{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:1.3rem;white-space:nowrap}.first span{color:var(--mute);font-size:.95rem;flex:1}.first em{font-style:normal;font-size:1.4rem;color:var(--gold)}
@@ -23,6 +23,9 @@ a{color:var(--accent)}
 #quiz .qno{color:var(--mute);font-size:.9rem}#quiz .qq{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:1.45rem;font-weight:600;margin:8px 0 6px;line-height:1.5}
 #quiz .qa{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}#quiz button{font:inherit;font-size:1rem;border:2px solid var(--gold);background:#fff;border-radius:999px;padding:10px 22px;cursor:pointer}#quiz button:hover{background:#fbf3e3}
 #quiz .qr{font-weight:700;font-size:1.15rem;margin:12px 0 4px}#quiz .qr.ok{color:#2f7a4a}#quiz .qr.ng{color:var(--accent)}
+.tnav{background:var(--card);border-left:5px solid var(--gold);border-radius:10px;padding:12px 18px;margin:14px 0;font-size:.95rem}
+.fs{margin-left:6px;border:1px solid rgba(255,255,255,.35);background:transparent;color:#e6d6b4;border-radius:999px;padding:4px 12px;font:inherit;font-size:.85rem;cursor:pointer;white-space:nowrap}
+html.big body{font-size:20px}html.big .card .tt{font-size:1.08rem}
 .slides{position:relative;background:var(--dark);overflow:hidden}
 .track{display:flex;transition:transform .6s ease}
 .slide{position:relative;min-width:100%;aspect-ratio:16/7;max-height:560px;overflow:hidden;color:#fff;text-decoration:none}

@@ -32,7 +32,7 @@
       var text = '三国志「本当か、作り話か」クイズで ' + qs.length + '問中' + score + '問正解でした。' + msg;
       box.innerHTML = '<div class="qq">' + qs.length + '問中 ' + score + '問正解</div><p>' + esc(msg) + '</p>' +
         '<p><button class="again">もう一度（問題が変わります）</button> <a class="ghost" target="_blank" rel="noopener" href="https://x.com/intent/post?text=' + encodeURIComponent(text) + '&url=' + encodeURIComponent('https://chikukan-yawa.github.io/quiz.html') + '">結果を X で知らせる</a></p>' +
-        '<p><a class="ghost" href="/chigai.html">答えの一覧（小説と正史の違い）</a></p>';
+        '';
       box.querySelector('.again').onclick = start;
     }
     start();
