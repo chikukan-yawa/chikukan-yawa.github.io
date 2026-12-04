@@ -6,7 +6,7 @@ html{scroll-behavior:smooth}
 body{margin:0;font-family:"Hiragino Sans","Noto Sans JP","Yu Gothic",system-ui,sans-serif;background:var(--paper);color:var(--ink);font-size:17px;line-height:1.85;-webkit-font-smoothing:antialiased}
 a{color:var(--accent)}
 .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
-.bar{position:sticky;top:0;z-index:20;background:rgba(20,17,13,.92);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px)}
+.bar{position:sticky;top:0;z-index:2000;background:rgba(20,17,13,.92);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px)}
 .bar .wrap{display:flex;align-items:center;gap:18px;height:60px}
 .logo{color:#f2e3c2;text-decoration:none;font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:1.35rem;letter-spacing:.18em;white-space:nowrap}
 .menu{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin-left:auto}
