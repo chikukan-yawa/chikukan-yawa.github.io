@@ -5,7 +5,7 @@ fetch('/places.json').then(function (r) { return r.json(); }).then(function (P) 
   P.forEach(function (p) {
     L.circleMarker([p.lat, p.lon], { radius: 7 + Math.min(p.eps.length, 5) * 1.5, color: '#9c2f1f', weight: 2, fillColor: '#b8893b', fillOpacity: .85 })
       .addTo(m)
-      .bindPopup('<b>' + esc(p.n) + '</b><br><span style="color:#777">今の' + esc(p.now) + '</span><br>' +
+      .bindPopup('<b><a href="' + p.u + '">' + esc(p.n) + '</a></b><br><span style="color:#777">今の' + esc(p.now) + '</span><br>' +
         p.eps.map(function (e) { return '<a href="' + e[0] + '">' + esc(e[1]) + '</a>'; }).join('<br>'));
   });
 });
