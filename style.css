@@ -26,6 +26,10 @@ a{color:var(--accent)}
 .tnav{background:var(--card);border-left:5px solid var(--gold);border-radius:10px;padding:12px 18px;margin:14px 0;font-size:.95rem}
 .fs{margin-left:6px;border:1px solid rgba(255,255,255,.35);background:transparent;color:#e6d6b4;border-radius:999px;padding:4px 12px;font:inherit;font-size:.85rem;cursor:pointer;white-space:nowrap}
 html.big body{font-size:20px}html.big .card .tt{font-size:1.08rem}
+.sub{display:flex;align-items:center;gap:16px;margin:18px 0;padding:16px 20px;border-radius:var(--r);background:#fff5f3;border:1px solid #f1c9c2}.sub b{display:block;font-size:1.05rem}.sub span{color:var(--mute);font-size:.92rem}.sub>div{flex:1}
+.subbtn{display:inline-block;background:#cc0000;color:#fff;text-decoration:none;font-weight:700;border-radius:999px;padding:10px 22px;white-space:nowrap}.subbtn:hover{background:#a80000}
+@media(max-width:640px){.sub{flex-direction:column;align-items:flex-start}}
+.faq details{background:var(--card);border-radius:12px;padding:12px 18px;margin:0 0 10px}.faq summary{font-weight:600;cursor:pointer}.faq p{margin:.5em 0 0}
 .slides{position:relative;background:var(--dark);overflow:hidden}
 .track{display:flex;transition:transform .6s ease}
 .slide{position:relative;min-width:100%;aspect-ratio:16/7;max-height:560px;overflow:hidden;color:#fff;text-decoration:none}
