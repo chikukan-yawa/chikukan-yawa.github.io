@@ -70,7 +70,7 @@ h2.sec:before{content:"";width:6px;height:1.2em;border-radius:3px;background:var
 .card .bd{padding:12px 14px 16px}
 .card .ep{font-size:.8rem;color:var(--mute)}
 .card .tt{font-weight:600;line-height:1.55;font-size:.98rem;margin-top:2px}
-.card.soon{cursor:default}.card.soon:hover{transform:none}.card .th{position:relative}.badge{position:absolute;right:10px;bottom:10px;background:var(--accent);color:#fff;font-size:.78rem;border-radius:999px;padding:2px 10px}
+.card .th{position:relative}.badge{position:absolute;right:10px;bottom:10px;background:var(--accent);color:#fff;font-size:.78rem;border-radius:999px;padding:2px 10px}
 .pill{display:inline-block;font-size:.75rem;color:#fff;border-radius:999px;padding:1px 9px;margin-right:6px;vertical-align:1px}
 .tabs{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 24px}
 .tabs a{text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 16px;font-size:.95rem}
