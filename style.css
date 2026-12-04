@@ -30,6 +30,8 @@ html.big body{font-size:20px}html.big .card .tt{font-size:1.08rem}
 .subbtn{display:inline-block;background:#cc0000;color:#fff;text-decoration:none;font-weight:700;border-radius:999px;padding:10px 22px;white-space:nowrap}.subbtn:hover{background:#a80000}
 @media(max-width:640px){.sub{flex-direction:column;align-items:flex-start}}
 .faq details{background:var(--card);border-radius:12px;padding:12px 18px;margin:0 0 10px}.faq summary{font-weight:600;cursor:pointer}.faq p{margin:.5em 0 0}
+.ikbox{margin:18px 0;padding:20px 24px;border-radius:var(--r);background:linear-gradient(135deg,#2a2015,#14110d);color:#f2e3c2}.ikbox .ikh{font-size:.85rem;letter-spacing:.2em;color:var(--gold)}.ikbox .src{color:#cdb98f;font-size:.9rem}.ikbox a{color:#f2e3c2}
+.ik{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:1.7rem;letter-spacing:.12em;margin:6px 0}
 .slides{position:relative;background:var(--dark);overflow:hidden}
 .track{display:flex;transition:transform .6s ease}
 .slide{position:relative;min-width:100%;aspect-ratio:16/7;max-height:560px;overflow:hidden;color:#fff;text-decoration:none}
