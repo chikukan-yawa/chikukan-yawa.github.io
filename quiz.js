@@ -7,7 +7,7 @@
   fetch('/quiz.json').then(function (r) { return r.json(); }).then(function (all) {
     var qs, i, score;
     function start() {
-      qs = all.slice().sort(function () { return Math.random() - .5; }).slice(0, Math.min(10, all.length));
+      var want = (location.hash.match(/q=([0-9a-f]+)/) || [])[1]; var first = want ? all.filter(function (x) { return x.id === want; }) : []; qs = first.concat(all.filter(function (x) { return first.indexOf(x) < 0; }).sort(function () { return Math.random() - .5; })).slice(0, Math.min(10, all.length)); if (want) history.replaceState(null, '', location.pathname);
       i = 0; score = 0; show();
     }
     function show() {
