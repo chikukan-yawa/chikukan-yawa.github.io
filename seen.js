@@ -34,3 +34,18 @@
   }
   mark();
 })();
+/* 公開の時刻を過ぎた「近日公開」を、見ている人の時計で公開済みに切り替える（2026年12月14日（月）本人「すでに出ているのに近日公開で残っているのはとても気になる」。Mac を常に動かしていないので、作り直しを待たずにページの側で切り替える） */
+(function () {
+  var now = Date.now();
+  var ng = document.getElementById('newgrid');
+  document.querySelectorAll('a.card.soon[data-at]').forEach(function (a) {
+    var t = Date.parse(a.getAttribute('data-at'));
+    if (!(t <= now)) return;
+    var b = a.querySelector('.badge'); if (b) b.remove();
+    a.classList.remove('soon');
+    var grid = a.parentNode;
+    if (ng) ng.insertBefore(a, ng.firstChild);
+    if (grid && !grid.querySelector('a.card')) { var sec = grid.closest('section') || grid; var h = grid.previousElementSibling; sec === grid && h ? (h.style.display = 'none', grid.style.display = 'none') : (sec.style.display = 'none'); }
+  });
+  document.querySelectorAll('.soonnote[data-at]').forEach(function (el) { if (Date.parse(el.getAttribute('data-at')) <= now) el.remove(); });
+})();
