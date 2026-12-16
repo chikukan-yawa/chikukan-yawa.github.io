@@ -4,7 +4,7 @@
   function load() { try { return JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) { return {}; } }
   function save(s) { try { localStorage.setItem(KEY, JSON.stringify(s)); } catch (e) {} }
   var seen = load();
-  function keyOf(href) { var m = (href || '').match(/\/((?:ep\d+|special-[\w-]+))\.html/); return m ? m[1] : null; }
+  function keyOf(href) { var m = (href || '').match(/\/((?:ep\d+|shunju[\w-]*|special-[\w-]+))\.html/); return m ? m[1] : null; }
   // 一覧のカードに「見た」の印
   function mark() {
     document.querySelectorAll('a.card').forEach(function (a) {
