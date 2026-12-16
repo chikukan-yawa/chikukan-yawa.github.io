@@ -44,7 +44,7 @@
     var b = a.querySelector('.badge'); if (b) b.remove();
     a.classList.remove('soon');
     var grid = a.parentNode;
-    if (ng) ng.insertBefore(a, ng.firstChild);
+    var to = (/^\/shunju/.test(a.getAttribute('href')) && document.getElementById('newgrid-s')) || ng; if (to) to.insertBefore(a, to.firstChild);
     if (grid && !grid.querySelector('a.card')) { var sec = grid.closest('section') || grid; var h = grid.previousElementSibling; sec === grid && h ? (h.style.display = 'none', grid.style.display = 'none') : (sec.style.display = 'none'); }
   });
   document.querySelectorAll('.soonnote[data-at]').forEach(function (el) { if (Date.parse(el.getAttribute('data-at')) <= now) el.remove(); });
