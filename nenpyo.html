@@ -36,5 +36,6 @@
 <script>/* 文字の大きさ（見る人に45歳以上が多い。選んだ大きさはこの端末に残る） */function cyFont(){var b=document.documentElement.classList.toggle('big');try{localStorage.setItem('chikukan_big',b?'1':'')}catch(e){}cyFontLabel();}function cyFontLabel(){var x=document.querySelector('.fs');if(x)x.textContent=document.documentElement.classList.contains('big')?'文字 小':'文字 大';}try{if(localStorage.getItem('chikukan_big'))document.documentElement.classList.add('big')}catch(e){}cyFontLabel();</script><script>/* 絵を右クリック・長押し・ドラッグで保存しにくくする（2026年12月4日（金）本人の指示） */document.addEventListener('contextmenu',function(e){if(e.target.closest('img,.slide,.pimg,.th,.hero'))e.preventDefault();});document.addEventListener('dragstart',function(e){if(e.target.tagName==='IMG')e.preventDefault();});</script>
 <script src="/seen.js" defer></script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "e18695acc7984651ab66fb47d772cfb2"}'></script><!-- End Cloudflare Web Analytics -->
+<script>/* 端末で「動きを減らす」を選んでいる人には、動画を止めてもとの絵を見せる */(function(){if(!(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches))return;document.querySelectorAll("video[autoplay]").forEach(function(v){v.removeAttribute("autoplay");v.pause();});})();</script>
 </body>
 </html>
